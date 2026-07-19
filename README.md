@@ -145,7 +145,7 @@ Real-LMS
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/babua-lms.git
+https://github.com/Coder-vibhi/babua-lms-.git
 ```
 
 Install Frontend
